@@ -1,0 +1,5 @@
+requests>=2.32.0
+beautifulsoup4>=4.14.0
+spacy>=3.8.0
+colorama>=0.4.6
+textblob>=0.18.0
